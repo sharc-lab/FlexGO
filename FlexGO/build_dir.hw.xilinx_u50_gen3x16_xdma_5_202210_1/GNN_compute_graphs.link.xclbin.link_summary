@@ -1,0 +1,1271 @@
+<ENTRY>
+{
+ "thisFile": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin.link_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Thu May 22 11:32:40 2025",
+ "timestampMillis": "1747927960193",
+ "buildStep": {
+  "cmdId": "b98310b8-6cc0-43c7-bc6b-5a773f671132",
+  "name": "v++",
+  "logFile": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/link.steps.log",
+  "commandLine": "/projects/tools/x86_64/rhel-8/xilinx/Vitis/2022.1/bin/unwrapped/lnx64.o/v++  --vivado.prop \"run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" -t hw --platform xilinx_u50_gen3x16_xdma_5_202210_1 --save-temps --vivado.prop run.synth_1.steps.retiming.is_enabled=1 --vivado.prop run.synth_1.steps.keep_equivalent_registers.is_enabled=0 --vivado.prop run.impl_1.strategy=Performance_ExploreWithRemap -l --hls.clock 100000000:GNN_compute_graphs --temp_dir ./_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1 -o./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin _x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.xo ",
+  "args": [
+   "-t",
+   "hw",
+   "--platform",
+   "xilinx_u50_gen3x16_xdma_5_202210_1",
+   "--save-temps",
+   "--vivado.prop",
+   "run.synth_1.steps.retiming.is_enabled=1",
+   "--vivado.prop",
+   "run.synth_1.steps.keep_equivalent_registers.is_enabled=0",
+   "--vivado.prop",
+   "run.impl_1.strategy=Performance_ExploreWithRemap",
+   "-l",
+   "--hls.clock",
+   "100000000:GNN_compute_graphs",
+   "--temp_dir",
+   "./_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1",
+   "-o./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin",
+   "_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.xo"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:32:40 2025",
+ "timestampMillis": "1747927960194",
+ "status": {
+  "cmdId": "b98310b8-6cc0-43c7-bc6b-5a773f671132",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Thu May 22 11:32:54 2025",
+ "timestampMillis": "1747927974320",
+ "buildSummary": {
+  "hardwarePlatform": "xilinx_u50_gen3x16_xdma_5_202210_1.xpfm",
+  "hardwareDsa": "",
+  "platformDirectory": "/opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_5_202210_1",
+  "runtime": "OpenCL",
+  "systemConfig": "Linux",
+  "flow": "BF_LINK",
+  "target": "TT_HW",
+  "binaryContainer": {
+   "base": {
+    "type": "BT_UKNOWN",
+    "name": "GNN_compute_graphs.link",
+    "file": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin",
+    "reports": [],
+    "uuid": ""
+   },
+   "kernels": []
+  },
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "GNN_compute_graphs",
+     "file": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/finalize.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/conv_layer.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/load_inputs.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/globals.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/linear.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/message_passing.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/GNN_compute.cc",
+     "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/GNN_compute_graphs/GNN_compute_graphs/cpu_sources/node_embedding.cc"
+    ],
+    "psSources": [],
+    "cuNames": [
+     "GNN_compute_graphs_1"
+    ],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "Vitis V++ Compiler Release 2022.1. SW Build 3524075 on 2022-04-13-17:42:45"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Thu May 22 11:32:56 2025",
+ "timestampMillis": "1747927976311",
+ "buildStep": {
+  "cmdId": "e29815d2-2c2b-49d5-ae94-6e98c8b544ce",
+  "name": "system_link",
+  "logFile": "",
+  "commandLine": "system_link --xo /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.xo -keep --xpfm /opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_5_202210_1/xilinx_u50_gen3x16_xdma_5_202210_1.xpfm --target hw --output_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int --temp_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/sys_link",
+  "args": [
+   "--xo",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.xo",
+   "-keep",
+   "--xpfm",
+   "/opt/xilinx/platforms/xilinx_u50_gen3x16_xdma_5_202210_1/xilinx_u50_gen3x16_xdma_5_202210_1.xpfm",
+   "--target",
+   "hw",
+   "--output_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int",
+   "--temp_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/sys_link"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:32:56 2025",
+ "timestampMillis": "1747927976312",
+ "status": {
+  "cmdId": "e29815d2-2c2b-49d5-ae94-6e98c8b544ce",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:33:18 2025",
+ "timestampMillis": "1747927998835",
+ "status": {
+  "cmdId": "e29815d2-2c2b-49d5-ae94-6e98c8b544ce",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Thu May 22 11:33:18 2025",
+ "timestampMillis": "1747927998844",
+ "buildStep": {
+  "cmdId": "0abea5ab-ac5a-4cd7-902c-0fb3fef9b6d6",
+  "name": "cf2sw",
+  "logFile": "",
+  "commandLine": "cf2sw -sdsl /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/sdsl.dat -rtd /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/cf2sw.rtd -nofilter /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/cf2sw_full.rtd -xclbin /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.xml -o /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.1.xml",
+  "args": [
+   "-sdsl",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/sdsl.dat",
+   "-rtd",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/cf2sw.rtd",
+   "-nofilter",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/cf2sw_full.rtd",
+   "-xclbin",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.xml",
+   "-o",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.1.xml"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:33:18 2025",
+ "timestampMillis": "1747927998845",
+ "status": {
+  "cmdId": "0abea5ab-ac5a-4cd7-902c-0fb3fef9b6d6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:33:40 2025",
+ "timestampMillis": "1747928020854",
+ "status": {
+  "cmdId": "0abea5ab-ac5a-4cd7-902c-0fb3fef9b6d6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Thu May 22 11:33:40 2025",
+ "timestampMillis": "1747928020865",
+ "buildStep": {
+  "cmdId": "1d27b694-7e75-481f-ac69-13fbd1a791c3",
+  "name": "rtd2_system_diagram",
+  "logFile": "",
+  "commandLine": "rtd2SystemDiagram",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:33:40 2025",
+ "timestampMillis": "1747928020865",
+ "status": {
+  "cmdId": "1d27b694-7e75-481f-ac69-13fbd1a791c3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Thu May 22 11:33:42 2025",
+ "timestampMillis": "1747928022366",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/systemDiagramModel.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:33:42 2025",
+ "timestampMillis": "1747928022369",
+ "status": {
+  "cmdId": "1d27b694-7e75-481f-ac69-13fbd1a791c3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Thu May 22 11:34:00 2025",
+ "timestampMillis": "1747928040747",
+ "buildStep": {
+  "cmdId": "7d002e63-9102-4876-a325-c039795a1ebc",
+  "name": "vpl",
+  "logFile": "",
+  "commandLine": "vpl -t hw -f xilinx_u50_gen3x16_xdma_5_202210_1 --remote_ip_cache /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/.ipcache -s --output_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int --log_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/logs/link --report_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link --config /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/vplConfig.ini -k /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link --no-info --iprepo /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/ip_repo/xilinx_com_hls_GNN_compute_graphs_1_0 --messageDb /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/run_link/vpl.pb /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/dr.bd.tcl",
+  "args": [
+   "-t",
+   "hw",
+   "-f",
+   "xilinx_u50_gen3x16_xdma_5_202210_1",
+   "--remote_ip_cache",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/.ipcache",
+   "-s",
+   "--output_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int",
+   "--log_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/logs/link",
+   "--report_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link",
+   "--config",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/vplConfig.ini",
+   "-k",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/kernel_info.dat",
+   "--webtalk_flag",
+   "Vitis",
+   "--temp_dir",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link",
+   "--no-info",
+   "--iprepo",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/ip_repo/xilinx_com_hls_GNN_compute_graphs_1_0",
+   "--messageDb",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/run_link/vpl.pb",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/dr.bd.tcl"
+  ],
+  "iniFiles": [
+   {
+    "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/vplConfig.ini",
+    "content": "[advanced]\nmisc=report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\nmisc=report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\nparam=compiler.enablePerformanceTrace=1\nparam=compiler.vppCurrentWorkingDir=/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified\nmisc=BinaryName=GNN_compute_graphs.link\n\n[connectivity]\nnk=GNN_compute_graphs:1:GNN_compute_graphs_1\n\n[vivado]\nprop=run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\nprop=run.synth_1.steps.retiming.is_enabled=1\nprop=run.synth_1.steps.keep_equivalent_registers.is_enabled=0\nprop=run.impl_1.strategy=Performance_ExploreWithRemap\n\n"
+   }
+  ],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:34:00 2025",
+ "timestampMillis": "1747928040749",
+ "status": {
+  "cmdId": "7d002e63-9102-4876-a325-c039795a1ebc",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Thu May 22 11:34:02 2025",
+ "timestampMillis": "1747928042623",
+ "buildStep": {
+  "cmdId": "b1ebb865-5061-42cf-9c30-64b633d70e19",
+  "name": "vpl",
+  "logFile": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/link.steps.log",
+  "commandLine": "/projects/tools/x86_64/rhel-8/xilinx/Vitis/2022.1/bin/unwrapped/lnx64.o/vpl -t hw -f xilinx_u50_gen3x16_xdma_5_202210_1 --remote_ip_cache /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/.ipcache -s --output_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int --log_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/logs/link --report_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link --config /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/vplConfig.ini -k /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link --no-info --iprepo /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xo/ip_repo/xilinx_com_hls_GNN_compute_graphs_1_0 --messageDb /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/run_link/vpl.pb /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/dr.bd.tcl ",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/run_link"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:34:02 2025",
+ "timestampMillis": "1747928042623",
+ "status": {
+  "cmdId": "b1ebb865-5061-42cf-9c30-64b633d70e19",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_VivadoProject",
+ "dateTimestamp": "Thu May 22 11:34:24 2025",
+ "timestampMillis": "1747928064580",
+ "vivadoProject": {
+  "openDir": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl",
+  "openScript": "openprj.tcl",
+  "relativeProject": "prj/prj.xpr"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Thu May 22 11:34:24 2025",
+ "timestampMillis": "1747928064583",
+ "buildStep": {
+  "cmdId": "a3be7f97-8232-464a-ac42-b628b46ca5dd",
+  "name": "vivado",
+  "logFile": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl/vivado.log",
+  "commandLine": "vivado -log vivado.log -applog -m64 -messageDb vivado.pb -mode batch -source vpl.tcl -notrace",
+  "args": [
+   "-log",
+   "vivado.log",
+   "-applog",
+   " -m64",
+   "-messageDb",
+   "vivado.pb",
+   "-mode",
+   "batch",
+   "-source",
+   "vpl.tcl",
+   "-notrace"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/run_link"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 11:34:24 2025",
+ "timestampMillis": "1747928064584",
+ "status": {
+  "cmdId": "a3be7f97-8232-464a-ac42-b628b46ca5dd",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Thu May 22 11:35:36 2025",
+ "timestampMillis": "1747928136685",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/automation_summary_update_bd.txt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "VITIS_DESIGN_FLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Thu May 22 17:01:48 2025",
+ "timestampMillis": "1747947708739",
+ "buildStep": {
+  "cmdId": "5e5f5256-68fb-447b-93e2-132919ee5fc9",
+  "name": "vivado.impl",
+  "logFile": "",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 17:01:48 2025",
+ "timestampMillis": "1747947708740",
+ "status": {
+  "cmdId": "5e5f5256-68fb-447b-93e2-132919ee5fc9",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Thu May 22 17:01:48 2025",
+ "timestampMillis": "1747947708741",
+ "buildStep": {
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6",
+  "name": "vivado.impl.impl_1",
+  "logFile": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl/prj/prj.runs/impl_1/runme.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl/prj/prj.runs/impl_1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Thu May 22 17:01:48 2025",
+ "timestampMillis": "1747947708741",
+ "status": {
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Thu May 22 23:04:00 2025",
+ "timestampMillis": "1747969440071",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/vivado/vpl/prj/prj.runs/impl_1/system_diagram.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Thu May 22 23:07:51 2025",
+ "timestampMillis": "1747969671539",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/kernel_service.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "KERNEL_SERVICE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Thu May 22 23:07:51 2025",
+ "timestampMillis": "1747969671543",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/kernel_service.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "KERNEL_SERVICE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435467",
+ "status": {
+  "cmdId": "a3be7f97-8232-464a-ac42-b628b46ca5dd",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435744",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435748",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_placed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435752",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_full_util_synthed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435755",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_full_util_routed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435758",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_slr_util_routed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_SLR_UTIL_ROUTED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435762",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_placed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_PLACEMENT",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435767",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_slr_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SLR_UTIL_ROUTED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435771",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_synthed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435774",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_slr_util_placed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_SLR_UTIL_PLACED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435778",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_full_util_synthed.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435781",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_slr_util_placed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SLR_UTIL_PLACED",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435784",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_routed.xutil",
+  "name": "",
+  "fileType": "XUTIL",
+  "reportType": "KERNEL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435788",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_kernel_util_synthed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "KERNEL_UTILIZATION_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435794",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_full_util_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_UTILIZATION_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435811",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/syn/ulp_GNN_compute_graphs_1_0_synth_1_ulp_GNN_compute_graphs_1_0_utilization_synth.rpt",
+  "name": "GNN_compute_graphs",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_UTILIZATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435816",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_system_diagram.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435862",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435905",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpx",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435909",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpv",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY_CONCISE",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435955",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_postroute_physopted.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435994",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_postroute_physopted.rpx",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:15 2025",
+ "timestampMillis": "1747986435998",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/imp/impl_1_hw_bb_locked_timing_summary_postroute_physopted.rpv",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_REPORT_TIMING_SUMMARY_CONCISE",
+  "cmdId": "ab6f6c21-d0fc-4400-9ecb-e42fc25287a6"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436030",
+ "status": {
+  "cmdId": "b1ebb865-5061-42cf-9c30-64b633d70e19",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436054",
+ "status": {
+  "cmdId": "7d002e63-9102-4876-a325-c039795a1ebc",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436065",
+ "buildStep": {
+  "cmdId": "54bee92b-4702-4973-87dc-d3025fefefd0",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "rtdgen",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436065",
+ "status": {
+  "cmdId": "54bee92b-4702-4973-87dc-d3025fefefd0",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436309",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link_xml.rtd",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "XCLBIN_INFO",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436325",
+ "buildStep": {
+  "cmdId": "c7e76f2d-b879-4e9e-8511-5a1bf862aeb6",
+  "name": "cf2sw",
+  "logFile": "",
+  "commandLine": "cf2sw -a /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/address_map.xml -sdsl /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/sdsl.dat -xclbin /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.xml -rtd /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.rtd -o /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.xml",
+  "args": [
+   "-a",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/address_map.xml",
+   "-sdsl",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/sdsl.dat",
+   "-xclbin",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/xclbin_orig.xml",
+   "-rtd",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.rtd",
+   "-o",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.xml"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:16 2025",
+ "timestampMillis": "1747986436326",
+ "status": {
+  "cmdId": "c7e76f2d-b879-4e9e-8511-5a1bf862aeb6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440826",
+ "status": {
+  "cmdId": "c7e76f2d-b879-4e9e-8511-5a1bf862aeb6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440827",
+ "buildStep": {
+  "cmdId": "9a112b8d-790b-4d47-b66b-9ba2d8715bcd",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "writeSystemDiagram",
+  "args": [
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.rtd",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/systemDiagramModelSlrBaseAddress.json"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440827",
+ "status": {
+  "cmdId": "9a112b8d-790b-4d47-b66b-9ba2d8715bcd",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440837",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/systemDiagramModelSlrBaseAddress.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "SYSTEM_DIAGRAM_PLUS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440839",
+ "status": {
+  "cmdId": "9a112b8d-790b-4d47-b66b-9ba2d8715bcd",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440840",
+ "buildStep": {
+  "cmdId": "b6897d80-f8b2-4208-ae53-e08c4c274a4b",
+  "name": "rtdgen",
+  "logFile": "",
+  "commandLine": "writeAutomationSummary",
+  "args": [
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/automation_summary.txt"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440840",
+ "status": {
+  "cmdId": "b6897d80-f8b2-4208-ae53-e08c4c274a4b",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440844",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/automation_summary.txt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "VITIS_DESIGN_FLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440845",
+ "status": {
+  "cmdId": "b6897d80-f8b2-4208-ae53-e08c4c274a4b",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440849",
+ "status": {
+  "cmdId": "54bee92b-4702-4973-87dc-d3025fefefd0",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440861",
+ "buildStep": {
+  "cmdId": "bcd8e78a-3f50-4a36-a01f-97a8b861b715",
+  "name": "xclbinutil",
+  "logFile": "",
+  "commandLine": "xclbinutil --add-section BITSTREAM:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/partial.bit --force --target hw --key-value SYS:dfx_enable:true --add-section :JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.rtd --append-section :JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/appendSection.rtd --add-section CLOCK_FREQ_TOPOLOGY:JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link_xml.rtd --add-section BUILD_METADATA:JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link_build.rtd --add-section EMBEDDED_METADATA:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.xml --add-section SYSTEM_METADATA:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/systemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:xilinx_u50_gen3x16_xdma_5_202210_1 --output /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin",
+  "args": [
+   "--add-section",
+   "BITSTREAM:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/partial.bit",
+   "--force",
+   "--target",
+   "hw",
+   "--key-value",
+   "SYS:dfx_enable:true",
+   "--add-section",
+   ":JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.rtd",
+   "--append-section",
+   ":JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/appendSection.rtd",
+   "--add-section",
+   "CLOCK_FREQ_TOPOLOGY:JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link_xml.rtd",
+   "--add-section",
+   "BUILD_METADATA:JSON:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link_build.rtd",
+   "--add-section",
+   "EMBEDDED_METADATA:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/GNN_compute_graphs.link.xml",
+   "--add-section",
+   "SYSTEM_METADATA:RAW:/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/link/int/systemDiagramModelSlrBaseAddress.json",
+   "--key-value",
+   "SYS:PlatformVBNV:xilinx_u50_gen3x16_xdma_5_202210_1",
+   "--output",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:20 2025",
+ "timestampMillis": "1747986440861",
+ "status": {
+  "cmdId": "bcd8e78a-3f50-4a36-a01f-97a8b861b715",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441175",
+ "status": {
+  "cmdId": "bcd8e78a-3f50-4a36-a01f-97a8b861b715",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441182",
+ "buildStep": {
+  "cmdId": "4bffdf7a-0357-4cd8-8f77-8771d5647d2d",
+  "name": "xclbinutilinfo",
+  "logFile": "",
+  "commandLine": "xclbinutil --quiet --force --info /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin.info --input /net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin",
+  "args": [
+   "--quiet",
+   "--force",
+   "--info",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin.info",
+   "--input",
+   "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/./build_dir.hw.xilinx_u50_gen3x16_xdma_5_202210_1/GNN_compute_graphs.link.xclbin"
+  ],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441182",
+ "status": {
+  "cmdId": "4bffdf7a-0357-4cd8-8f77-8771d5647d2d",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441760",
+ "status": {
+  "cmdId": "4bffdf7a-0357-4cd8-8f77-8771d5647d2d",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441767",
+ "buildStep": {
+  "cmdId": "5d901e51-9881-4ecc-ab02-1bacda50dbf7",
+  "name": "generate_sc_driver",
+  "logFile": "",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441767",
+ "status": {
+  "cmdId": "5d901e51-9881-4ecc-ab02-1bacda50dbf7",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:21 2025",
+ "timestampMillis": "1747986441770",
+ "status": {
+  "cmdId": "5d901e51-9881-4ecc-ab02-1bacda50dbf7",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:22 2025",
+ "timestampMillis": "1747986442552",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/system_estimate_GNN_compute_graphs.link.xtxt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "GLOBAL_SYSTEM_ESTIMATE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:22 2025",
+ "timestampMillis": "1747986442730",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/reports/link/v++_link_GNN_compute_graphs.link_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:22 2025",
+ "timestampMillis": "1747986442730",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/v++_link_GNN_compute_graphs.link_guidance.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Fri May 23 03:47:22 2025",
+ "timestampMillis": "1747986442734",
+ "report": {
+  "path": "/net/netscratch/pguruprasanna3/FlowGNN/FlowGNN_Unified/_x.hw.xilinx_u50_gen3x16_xdma_5_202210_1/logs/optraceViewer.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "OPERATION_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Fri May 23 03:47:22 2025",
+ "timestampMillis": "1747986442738",
+ "status": {
+  "cmdId": "b98310b8-6cc0-43c7-bc6b-5a773f671132",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
